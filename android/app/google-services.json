@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545519722391",
+    "project_id": "fidel-app-ec2a4",
+    "storage_bucket": "fidel-app-ec2a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545519722391:android:848ad7173033552982eed2",
+        "android_client_info": {
+          "package_name": "com.example.fidel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYhqoq6okQ0XirzxgjFYTzjir9nnMrkx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
